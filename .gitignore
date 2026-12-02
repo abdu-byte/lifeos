@@ -28,3 +28,7 @@ dist-single
 *.njsproj
 *.sln
 *.sw?
+node_modules/
+.env
+dist/
+build/
